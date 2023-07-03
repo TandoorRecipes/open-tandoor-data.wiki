@@ -1,5 +1,7 @@
 # Tandoor Open Data Conventions
 
+These conventions are discussed on discord and in this pad https://etherpad.wikimedia.org/p/V9gGjw-CAk8oigAODMzc
+
 ## FDC import 
 
 When importing nutrional details from https://fdc.nal.usda.gov/, prefer raw ingredients over prepared ones.
